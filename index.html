@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Maryam ❤️</title>
+
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto&display=swap" rel="stylesheet">
+
+<!-- Lottie -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/lottie-web/5.10.2/lottie.min.js"></script>
+
+<style>
+  /* ===== General Styles ===== */
+  * { margin:0; padding:0; box-sizing:border-box; font-family:'Roboto', sans-serif; }
+  body { background: #fff0f5; overflow-x:hidden; color:#333; position:relative; }
+  h1,h2,h3 { font-family:'Great Vibes', cursive; }
+  a { text-decoration:none; }
+
+  /* ===== Floating Hearts ===== */
+  .heart {
+    position:absolute;
+    color:#ff4d6d;
+    font-size:24px;
+    animation: float 8s linear infinite;
+    z-index: 1;
+  }
+  @keyframes float {
+    0% { transform: translateY(100vh) translateX(0) rotate(0deg); opacity:0; }
+    50% { opacity:1; }
+    100% { transform: translateY(-100vh) translateX(50px) rotate(360deg); opacity:0; }
+  }
+
+  /* ===== Landing Section ===== */
+  #landing {
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    position:relative;
+    background: linear-gradient(135deg, #ffd6e0, #ffe0f7);
+    overflow:hidden;
+  }
+  #landing h1 {
+    font-size:3rem;
+    color:#ff1a75;
+    margin-bottom:20px;
+    text-shadow: 0 0 10px #ff4d6d, 0 0 20px #ff99cc;
+  }
+  #landing p {
+    font-size:1.5rem;
+    color:#ff4d6d;
+    max-width:700px;
+  }
+
+  /* Typewriter */
+  .typewriter {
+    display:inline-block;
+    border-right:2px solid #ff4d6d;
+    white-space:nowrap;
+    overflow:hidden;
+    animation: typing 6s steps(100,end), blink 0.75s step-end infinite;
+  }
+  @keyframes typing { from{width:0} to{width:100%} }
+  @keyframes blink { 50%{border-color:transparent} }
+
+  /* 3D Floating Name */
+  #floatingName {
+    font-size:2rem;
+    color:#ff1a75;
+    text-shadow:0 0 10px #ff4d6d, 0 0 20px #ff99cc;
+    position:absolute;
+    top:30%; left:50%;
+    transform: translate(-50%, -50%);
+    animation: rotateName 15s linear infinite alternate;
+  }
+  @keyframes rotateName {
+    0% { transform: translate(-50%, -50%) rotateY(0deg) rotateX(0deg);}
+    50% { transform: translate(-50%, -50%) rotateY(180deg) rotateX(20deg);}
+    100% { transform: translate(-50%, -50%) rotateY(360deg) rotateX(0deg);}
+  }
+
+  /* Timeline */
+  #timeline { padding:80px 20px; background:#ffe6f2; text-align:center; }
+  .event { margin:40px 0; }
+  .event img { width:300px; border-radius:15px; transition: transform 0.3s; }
+  .event img:hover { transform: scale(1.05); }
+
+  /* Poetry */
+  #poetry { padding:80px 20px; background:#fff0f5; text-align:center; }
+  .sparkle {
+    color:#ff1a75;
+    font-weight:bold;
+    text-shadow:0 0 5px #ff4d6d, 0 0 10px #ff99cc;
+    animation:sparkle 1.5s infinite alternate;
+  }
+  @keyframes sparkle { 0%{text-shadow:0 0 5px #ff4d6d,0 0 10px #ff99cc} 100%{text-shadow:0 0 15px #ff4d6d,0 0 25px #ff99cc} }
+
+  /* Gift */
+  #gift { padding:80px 20px; background:#ffe6f2; text-align:center; position:relative; }
+  .gift-box {
+    width:150px; height:150px; background:#ff4d6d; border-radius:15px;
+    display:flex; justify-content:center; align-items:center; color:white;
+    font-size:1.2rem; cursor:pointer; position:relative;
+    transition: transform 0.3s, box-shadow 0.3s;
+    z-index:2;
+  }
+  .gift-box:hover { transform: scale(1.1); box-shadow:0 0 20px #ff4d6d; }
+
+  #fireworksCanvas {
+    position:absolute; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:1;
+  }
+
+  /* Countdown */
+  #countdown { padding:80px 20px; background:#fff0f5; text-align:center; }
+  #timer { font-size:2.5rem; color:#ff1a75; text-shadow:0 0 10px #ff4d6d; }
+
+  /* Click Hearts */
+  .click-heart { position:absolute; font-size:24px; color:#ff1a75; pointer-events:none; animation: clickFloat 2s forwards; }
+  @keyframes clickFloat { 0%{transform:translateY(0) scale(1);opacity:1} 100%{transform:translateY(-150px) scale(1.5);opacity:0} }
+
+  /* Virtual Hug Button */
+  #hugBtn {
+    position:fixed; bottom:20px; left:50%; transform:translateX(-50%);
+    padding:15px 30px; background:#ff1a75; color:white; border:none; border-radius:20px;
+    font-size:1rem; cursor:pointer; z-index:5; box-shadow:0 0 20px #ff4d6d;
+  }
+</style>
+</head>
+<body>
+
+<!-- Floating Hearts -->
+<script>
+  for(let i=0;i<30;i++){
+    let heart = document.createElement('div');
+    heart.className='heart';
+    heart.style.left=Math.random()*100+'vw';
+    heart.style.animationDuration=(5+Math.random()*5)+'s';
+    heart.style.fontSize=(10+Math.random()*30)+'px';
+    heart.innerHTML='❤️';
+    document.body.appendChild(heart);
+  }
+</script>
+
+<!-- Landing Section -->
+<section id="landing">
+  <h1>Happy Birthday, <span class="sparkle">Maryam</span> ❤️</h1>
+  <p class="typewriter">You are my world, my heart, my everything. Every moment with you is a beautiful memory I cherish forever.</p>
+  <div id="floatingName">Syeda Maryam Hanzala Hussain Shah Kazmi</div>
+</section>
+
+<!-- Timeline Section -->
+<section id="timeline">
+  <h2>Our Journey Together</h2>
+  <div class="event"><h3>First Meeting</h3><img src="https://via.placeholder.com/300x200.png?text=First+Meeting"></div>
+  <div class="event"><h3>Special Date</h3><img src="https://via.placeholder.com/300x200.png?text=Special+Date"></div>
+  <div class="event"><h3>Memorable Trip</h3><img src="https://via.placeholder.com/300x200.png?text=Trip"></div>
+</section>
+
+<!-- Poetry Section -->
+<section id="poetry">
+  <h2>Poetry for You</h2>
+  <p>Roses are red, violets are blue, <span class="sparkle">Maryam</span>, my heart beats for you ❤️</p>
+  <p>تیرا چہرہ ہے جیسے چاندنی، میری دنیا میں سب سے حسین <span class="sparkle">مریم</span></p>
+</section>
+
+<!-- Gift Section -->
+<section id="gift">
+  <h2>Click the Gift 🎁</h2>
+  <div class="gift-box" id="giftBox">Open Me</div>
+  <canvas id="fireworksCanvas"></canvas>
+</section>
+
+<!-- Countdown Section -->
+<section id="countdown">
+  <h2>Countdown to Your Birthday</h2>
+  <div id="timer">00d 00h 00m 00s</div>
+</section>
+
+<!-- Background Music -->
+<audio id="bgMusic" loop autoplay>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+<button onclick="toggleMusic()" style="position:fixed;top:20px;right:20px;padding:10px 20px;background:#ff1a75;color:white;border:none;border-radius:10px;cursor:pointer;z-index:10;">Mute/Unmute</button>
+
+<!-- Virtual Hug Button -->
+<button id="hugBtn">💖 Virtual Hug 💖</button>
+
+<script>
+  // ===== Music Toggle =====
+  const music = document.getElementById('bgMusic');
+  function toggleMusic(){ music.paused?music.play():music.pause(); }
+
+  // ===== Countdown Timer =====
+  const birthday = new Date("2025-12-07T00:00:00").getTime();
+  const timerEl = document.getElementById('timer');
+  setInterval(()=>{
+    const now = new Date().getTime();
+    const diff = birthday-now;
+    const d=Math.floor(diff/(1000*60*60*24));
+    const h=Math.floor((diff%(1000*60*60*24))/(1000*60*60));
+    const m=Math.floor((diff%(1000*60*60))/(1000*60));
+    const s=Math.floor((diff%(1000*60))/1000);
+    timerEl.innerHTML=`${d}d ${h}h ${m}m ${s}s`;
+    if(diff<=0){
+      timerEl.innerHTML="🎉 It's Your Birthday Maryam! 🎉";
+      triggerFireworks();
+    }
+  },1000);
+
+  // ===== Fireworks =====
+  const canvas = document.getElementById('fireworksCanvas');
+  const ctx = canvas.getContext('2d');
+  canvas.width=window.innerWidth;
+  canvas.height=window.innerHeight;
+
+  function triggerFireworks(){
+    for(let i=0;i<200;i++){
+      let x=Math.random()*canvas.width;
+      let y=Math.random()*canvas.height/2;
+      let size=Math.random()*5+2;
+      ctx.fillStyle=`hsl(${Math.random()*360},100%,50%)`;
+      ctx.beginPath();
+      ctx.arc(x,y,size,0,Math.PI*2);
+      ctx.fill();
+    }
+  }
+
+  document.getElementById('giftBox').addEventListener('click',()=>{
+    alert("Happy Birthday Maryam! ❤️ You are my everything!");
+    triggerFireworks();
+  });
+
+  // ===== Click Hearts =====
+  document.body.addEventListener('click',e=>{
+    const heart=document.createElement('div');
+    heart.className='click-heart';
+    heart.style.left=e.pageX+'px';
+    heart.style.top=e.pageY+'px';
+    heart.innerHTML='❤️';
+    document.body.appendChild(heart);
+    setTimeout(()=>heart.remove(),2000);
+  });
+
+  // ===== Virtual Hug =====
+  const hugBtn=document.getElementById('hugBtn');
+  hugBtn.addEventListener('click',()=>{
+    document.body.style.transition="all 0.5s";
+    document.body.style.transform="scale(1.05)";
+    setTimeout(()=>{document.body.style.transform="scale(1)";},500);
+    triggerFireworks();
+  });
+</script>
+</body>
+</html>
